@@ -8,8 +8,8 @@
 [![FF3](https://media.retroachievements.org/Images/034315.png)](https://retroachievements.org/game/4663)
 [![LLG](https://media.retroachievements.org/Images/086107.png)](https://retroachievements.org/game/26438)
 
-## Coming Soon
+## Claimed
 [![NMS](https://media.retroachievements.org/Images/101138.png)](https://retroachievements.org/game/30060)
 
-## On Hold
+## Pending Approval
 [![NMS](https://media.retroachievements.org/Images/096503.png)](https://retroachievements.org/game/29771)
