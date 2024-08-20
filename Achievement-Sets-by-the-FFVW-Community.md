@@ -1,1 +1,5 @@
-[![LLG](https://media.retroachievements.org/Images/086107.png)](https://retroachievements.org/game/26438) [![FF3](https://media.retroachievements.org/Images/034315.png)](https://retroachievements.org/game/4663)
+[![LLG](https://media.retroachievements.org/Images/086107.png)](https://retroachievements.org/game/26438)
+[![FF3](https://media.retroachievements.org/Images/034315.png)](https://retroachievements.org/game/4663)
+
+[![FFVW](https://media.retroachievements.org/Images/097750.png)](https://retroachievements.org/game/29847)
+[![FFVWS](https://media.retroachievements.org/Images/097940.png)](https://retroachievements.org/game/29863)
