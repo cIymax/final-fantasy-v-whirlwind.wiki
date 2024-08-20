@@ -11,6 +11,7 @@
 1. Steal infinitely
 1. Rift Castle door persists
 1. Cutscenes skips: intro, character recruitment, and tree ExDeath.
+1. Double walkspeed and runspeed.
 
 ## Game Rebalancing
 
