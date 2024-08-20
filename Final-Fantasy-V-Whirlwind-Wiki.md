@@ -20,4 +20,9 @@
 
 ## Fixing Vanilla Bugs
 
-Quick Leaking. Kiss of Blessing, Knife Scaling, Observe, Power Drink, Item Duping.
+1. Quick Leaking
+1. Kiss of Blessing
+1. Knife Scaling
+1. Observe
+1. Power Drink
+1. Item Duping
