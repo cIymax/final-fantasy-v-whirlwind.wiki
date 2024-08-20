@@ -1,6 +1,4 @@
-![](https://www.romhacking.net/translations/snes/images/7324titlescreen.png) ![](https://www.romhacking.net/translations/snes/images/7324screenshot2.png)
-
-<img src="[drawing.jpg](https://www.romhacking.net/translations/snes/images/7324titlescreen.png)" alt="drawing" width="200"/>
+![](https://www.romhacking.net/translations/snes/images/7324titlescreen.png)
 
 Welcome to the Official Wiki for Final Fantasy V: Whirlwind (FFVW).
 
