@@ -1,5 +1,5 @@
 ## Available Now
-[![FILLY](https://media.retroachievements.org/Images/100520.png)](https://retroachievements.org/game/26376)
+[![FILLY](https://media.retroachievements.org/Images/100520.png)](https://retroachievements.org/game/26376 "Title" target="_blank")
 [![NMS](https://media.retroachievements.org/Images/100802.png)](https://retroachievements.org/game/30061)
 
 [![FFVW](https://media.retroachievements.org/Images/097750.png)](https://retroachievements.org/game/29847)
