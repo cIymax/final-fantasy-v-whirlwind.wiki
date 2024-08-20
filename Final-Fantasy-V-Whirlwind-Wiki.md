@@ -54,6 +54,7 @@ Changes fixed encounters.  Does not affect fixed encounters.
 1. Break MP limit
 1. Customize four ability slots
 1. Skip turn in battle
+1. Improved Optimize: cursed-types equips no longer selected
 1. Steal infinitely
 1. Cast Exit anywhere
 1. Menuing of characters in KO, Zombified, or Petrified status
