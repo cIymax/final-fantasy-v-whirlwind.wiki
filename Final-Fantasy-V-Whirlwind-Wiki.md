@@ -4,8 +4,9 @@ List WIP.
 
 ## Game Modes
 
-1. Auto and manual seeding
-1. Normal and Experimental modes: Experimental has access to world warps and 4x ABP.
+### Auto and manual seeding
+### Normal and Experimental modes
+Experimental has access to world warps and 4x ABP.
 1. LevelUp and Fiesta types
 1. 98JobsEach and Vanilla styles of LevelUp
 1. 4JobsEach and 20Jobs styles of Fiesta
