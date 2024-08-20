@@ -32,6 +32,7 @@ Includes chest items and chest gil.
 1. World warps: Tule, Tent Island, Xezat's Fleet, and Town of Mirage's Uncanny Door.  Experimental mode only.
 1. All jobs available at start.  Experimental mode or Vanilla-Style-EarlyJobs only.
 1. Encounters Off via Config.  Operational only after finishing a non-Vanilla run.
+1. Game-clear data autosaved
 1. Break Damage limit
 1. Break HP limit
 1. Break MP limit
