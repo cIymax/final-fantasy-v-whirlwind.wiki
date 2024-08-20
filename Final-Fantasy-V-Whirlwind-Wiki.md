@@ -57,9 +57,9 @@ Includes chest items and chest gil.
 ## Game Rebalancing
 
 1. MP +10% now MP +100%.  MP +30% now MP +200%.
+1. All Dancer equips stackably improve SwordDance rolls.  Includes Ribbon.
 1. Berserkers can equip KnightSwords.
 1. Berserkers can berserk using many more first-slot abilities.
-1. All Dancer equips stackably improve SwordDance rolls.  Includes Ribbon.
 1. Shinryu and Omega now drop Cursed Shields.
 
 ## Fixing Vanilla Bugs
