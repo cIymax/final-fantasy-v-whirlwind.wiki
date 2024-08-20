@@ -8,6 +8,8 @@
 [![FF3](https://media.retroachievements.org/Images/034315.png)](https://retroachievements.org/game/4663)
 [![LLG](https://media.retroachievements.org/Images/086107.png)](https://retroachievements.org/game/26438)
 
+[![RSMS](https://media.retroachievements.org/Images/073093.png)](https://retroachievements.org/game/19066)
+
 ## Claimed
 [![NMS](https://media.retroachievements.org/Images/101138.png)](https://retroachievements.org/game/30060)
 
