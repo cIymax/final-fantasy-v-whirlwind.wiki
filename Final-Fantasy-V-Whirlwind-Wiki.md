@@ -70,3 +70,9 @@ Includes chest items and chest gil.
 1. Observe
 1. Power Drink
 1. Item duping
+
+## Available Builds
+
+1. Release - RHDN
+1. Beta - RHDN bonus
+1. Experimental - FFVW Discord
