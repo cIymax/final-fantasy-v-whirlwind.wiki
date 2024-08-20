@@ -50,7 +50,7 @@ Includes chest items and chest gil.
 1. Skip turn in battle
 1. L/R character scrolling for Equip and Status menus
 1. Rift Castle door persists
-1. Cutscenes skips: intro, character recruitment, and tree ExDeath
+1. Cutscenes skips: intro, character recruitment, and tree ExDeath. Optional patch available to reinsert skipped cutscenes.
 1. Double walkspeed and runspeed
 1. Mime sprites for Galuf
 
