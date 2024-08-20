@@ -3,7 +3,7 @@
 ## Game Modes
 
 1. Auto and manual seeding
-1. Normal and Experimental modes
+1. Normal and Experimental modes: Experimental has access to world warps and 4x ABP.
 1. LevelUp and Fiesta types
 1. 98JobsEach and Vanilla styles of LevelUp
 1. 4JobsEach and 20Jobs styles of Fiesta
@@ -17,6 +17,7 @@
 
 ## Game Improvements
 
+1. World warps: Tule, Tent Island, Xezat's Fleet, and Town of Mirage's Uncanny Door.
 1. Break Damage limit
 1. Break HP limit
 1. Break MP limit
