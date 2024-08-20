@@ -2,6 +2,9 @@
 
 Page WIP.
 
+## Patch Info
+Use over RPGe translation.
+
 ## Game Modes
 
 ### Auto and manual seeding
