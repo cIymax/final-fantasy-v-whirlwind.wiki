@@ -4,13 +4,13 @@
 
 ## Game Improvements
 
-1. Break Damage Limit
-1. Break HP Limit
-1. Break MP Limit
-1. Customize Four Ability Slots
-1. Steal Infinitely
-1. Rift Castle Door Persists
-1. Cutscenes skipped: intro, character recruitment, and tree ExDeath.
+1. Break Damage limit
+1. Break HP limit
+1. Break MP limit
+1. Customize four ability slots
+1. Steal infinitely
+1. Rift Castle door persists
+1. Cutscenes skips: intro, character recruitment, and tree ExDeath.
 
 ## Game Rebalancing
 
@@ -21,9 +21,9 @@
 
 ## Fixing Vanilla Bugs
 
-1. Quick Leaking
+1. Quick leaking
 1. Kiss of Blessing
-1. Knife Scaling
+1. Knife scaling
 1. Observe
 1. Power Drink
-1. Item Duping
+1. Item duping
