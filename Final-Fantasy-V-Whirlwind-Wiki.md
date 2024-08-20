@@ -77,5 +77,7 @@ Changes fixed encounters.  Does not affect fixed encounters.
 ## Available Builds
 
 1. Release - RHDN
+Other authorized hosts: RHDO, FantasyAnime
 1. Beta - RHDN bonus
+Other authorized hosts: RHDO, FantasyAnime
 1. Experimental - FFVW Discord
