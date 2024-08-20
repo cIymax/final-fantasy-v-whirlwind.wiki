@@ -86,3 +86,7 @@ Other authorized hosts: RHDO, FantasyAnime
 ### Beta - RHDN bonus
 Other authorized hosts: RHDO, FantasyAnime
 ### Experimental - FFVW Discord
+
+## Optional Upgrade Patches
+
+### xJ4ck's FFV Clean for FFVW Release
