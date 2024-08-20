@@ -8,16 +8,16 @@ List WIP.
 ### Normal and Experimental modes
 Experimental has access to world warps and 4x ABP.
 ### LevelUp and Fiesta types
-### 98JobsEach and Vanilla styles of LevelUp
-### 4JobsEach and 20Jobs styles of Fiesta
-### Crystal and Early jobs of Vanilla-style
+#### 98JobsEach and Vanilla styles of LevelUp
+##### Crystal and Early jobs of Vanilla-style
+#### 4JobsEach and 20Jobs styles of Fiesta
 ### Encounters Off
 Operational only after finishing a non-Vanilla run.
 ### Randomize chest items and chest gil
 ### Randomize enemies
 ### Randomize shop weapons, shop armor, or both
 ### Randomize shop magic
-1. Randomize shop items
+### Randomize shop items
 
 ## Game Improvements
 
