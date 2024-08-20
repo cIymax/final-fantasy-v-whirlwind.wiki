@@ -1,9 +1,5 @@
 ![](https://www.romhacking.net/translations/snes/images/7324titlescreen.png)
 
-Welcome to the Official Wiki for Final Fantasy V: Whirlwind (FFVW).
-
-Testing
-
 ## Game Modes
 
 ## Game Improvements
