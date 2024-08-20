@@ -4,7 +4,12 @@
 
 ## Game Improvements
 
-Break Damage Limit, Break HP Limit, Break MP Limit, Customize Four Ability Slots, Steal Infinitely, Rift Castle Door Persists.
+1. Break Damage Limit
+1. Break HP Limit
+1. Break MP Limit
+1. Customize Four Ability Slots
+1. Steal Infinitely
+1. Rift Castle Door Persists
 
 ## Game Rebalancing
 
