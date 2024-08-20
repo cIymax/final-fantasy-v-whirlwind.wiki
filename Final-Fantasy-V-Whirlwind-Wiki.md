@@ -7,15 +7,16 @@ List WIP.
 ### Auto and manual seeding
 ### Normal and Experimental modes
 Experimental has access to world warps and 4x ABP.
-1. LevelUp and Fiesta types
-1. 98JobsEach and Vanilla styles of LevelUp
-1. 4JobsEach and 20Jobs styles of Fiesta
-1. Crystal and Early jobs of Vanilla-style
-1. Encounters Off via Config after finishing a non-Vanilla run
-1. Randomize chest items and chest gil
-1. Randomize enemies
-1. Randomize shop weapons, shop armor, or both
-1. Randomize shop magic
+### LevelUp and Fiesta types
+### 98JobsEach and Vanilla styles of LevelUp
+### 4JobsEach and 20Jobs styles of Fiesta
+### Crystal and Early jobs of Vanilla-style
+### Encounters Off
+Operational only after finishing a non-Vanilla run.
+### Randomize chest items and chest gil
+### Randomize enemies
+### Randomize shop weapons, shop armor, or both
+### Randomize shop magic
 1. Randomize shop items
 
 ## Game Improvements
