@@ -13,11 +13,14 @@ Experimental has access to world warps and 4x ABP.
 #### 4JobsEach and 20Jobs styles of Fiesta
 ### Encounters Off
 Operational only after finishing a non-Vanilla run.
-### Randomize chest items and chest gil
-### Randomize enemies
-### Randomize shop weapons, shop armor, or both
-### Randomize shop magic
-### Randomize shop items
+### More Randomization
+#### Chests
+Includes chest items and chest gil.
+#### Enemies
+#### Shop listings
+1. Shop equips.  Includes shop weapons, shop armor, or both
+1. Shop magic
+1. Shop items
 
 ## Game Improvements
 
