@@ -12,6 +12,8 @@ Experimental has access to world warps and 4x ABP.
 #### 98JobsEach and Vanilla styles of LevelUp
 ##### Crystal and Early jobs of Vanilla-style
 #### 4JobsEach and 20Jobs styles of Fiesta
+4JobsEach: each character records 4 rolls, Freelancer excluded; no character duplicates; party duplicates OK.  16 rolls total.
+20Jobs: each character records 5 rolls, Freelancer and Mime excluded; no character duplicates; no party duplicates (can roll these (called "internships"), but they won't be recorded).  Ensures all other jobs are covered.
 ### More Randomization
 #### Chests
 Includes chest items and chest gil.
