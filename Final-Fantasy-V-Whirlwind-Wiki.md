@@ -9,6 +9,8 @@
 1. Break MP limit
 1. Customize four ability slots
 1. Steal infinitely
+1. Skip turn in battle
+1. L/R character scrolling for Equip and Status menus
 1. Rift Castle door persists
 1. Cutscenes skips: intro, character recruitment, and tree ExDeath.
 1. Double walkspeed and runspeed.
