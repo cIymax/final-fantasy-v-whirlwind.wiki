@@ -1,6 +1,6 @@
 ![](https://www.romhacking.net/translations/snes/images/7324titlescreen.png)
 
-List WIP.
+Page WIP.
 
 ## Game Modes
 
