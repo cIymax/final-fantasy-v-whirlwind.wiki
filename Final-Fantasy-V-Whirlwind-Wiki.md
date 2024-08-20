@@ -48,7 +48,7 @@ Changes fixed encounters.  Does not affect fixed encounters.
 1. Encounters Off via Config.  Operational only after finishing a non-Vanilla run.
 1. Game-clear data autosaved
 1. Hack seed-state saved when saving game
-1. Victory count now tracked and shown in Menu
+1. Victory count now tracked and shown in Menu next to Gil
 1. Break damage limit
 1. Break HP limit
 1. Break MP limit
