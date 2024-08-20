@@ -12,8 +12,6 @@ Experimental has access to world warps and 4x ABP.
 #### 98JobsEach and Vanilla styles of LevelUp
 ##### Crystal and Early jobs of Vanilla-style
 #### 4JobsEach and 20Jobs styles of Fiesta
-### Encounters Off
-Operational only after finishing a non-Vanilla run.
 ### More Randomization
 #### Chests
 Includes chest items and chest gil.
@@ -33,6 +31,7 @@ Includes chest items and chest gil.
 
 1. World warps: Tule, Tent Island, Xezat's Fleet, and Town of Mirage's Uncanny Door.  Experimental mode only.
 1. All jobs available at start.  Experimental mode or Vanilla-Style-EarlyJobs only.
+1. Encounters Off via Config.  Operational only after finishing a non-Vanilla run.
 1. Break Damage limit
 1. Break HP limit
 1. Break MP limit
