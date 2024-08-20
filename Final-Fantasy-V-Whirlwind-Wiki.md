@@ -10,6 +10,7 @@
 1. Customize Four Ability Slots
 1. Steal Infinitely
 1. Rift Castle Door Persists
+1. Cutscenes skipped: intro, character recruitment, and tree ExDeath.
 
 ## Game Rebalancing
 
