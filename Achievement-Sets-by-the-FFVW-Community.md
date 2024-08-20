@@ -1,4 +1,4 @@
-## Available Now
+## Released
 [![FILLY](https://media.retroachievements.org/Images/100520.png)](https://retroachievements.org/game/26376)
 [![NMS](https://media.retroachievements.org/Images/100802.png)](https://retroachievements.org/game/30061)
 
