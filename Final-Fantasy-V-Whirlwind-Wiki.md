@@ -44,6 +44,7 @@ Changes fixed encounters.  Does not affect fixed encounters.
 1. All jobs available at start.  Experimental mode or Vanilla-Style-EarlyJobs only.
 1. Encounters Off via Config.  Operational only after finishing a non-Vanilla run.
 1. Game-clear data autosaved
+1. Victory count now tracked and shown in Menu
 1. Break damage limit
 1. Break HP limit
 1. Break MP limit
