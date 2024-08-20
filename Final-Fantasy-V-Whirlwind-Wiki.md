@@ -22,6 +22,12 @@ Includes chest items and chest gil.
 1. Shop magic
 1. Shop items
 
+## New Secrets
+
+1. New Equip: Cursed Shield
+1. New boss challenge involving three bosses
+1. Portal for unlocking hidden features
+
 ## Game Improvements
 
 1. World warps: Tule, Tent Island, Xezat's Fleet, and Town of Mirage's Uncanny Door.
