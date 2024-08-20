@@ -25,7 +25,7 @@ Includes chest items and chest gil.
 ## New Secrets
 
 1. New equip: Cursed Shield
-1. New boss challenge involving three bosses
+1. New boss challenge involving three bosses in a new formation
 1. Portal for unlocking hidden features
 
 ## Game Improvements
