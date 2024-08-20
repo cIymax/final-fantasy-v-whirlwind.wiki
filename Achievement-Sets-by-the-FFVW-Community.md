@@ -9,3 +9,6 @@
 
 ## Coming Soon
 [![NMS](https://media.retroachievements.org/Images/101138.png)](https://retroachievements.org/game/30060)
+
+## On Hold
+[![NMS](https://media.retroachievements.org/Images/096503.png)](https://retroachievements.org/game/29771)
