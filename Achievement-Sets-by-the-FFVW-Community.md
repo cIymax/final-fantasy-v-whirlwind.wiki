@@ -1,1 +1,1 @@
-# Achievement Sets by the FFVW Community
+![](https://media.retroachievements.org/Images/086107.png)
