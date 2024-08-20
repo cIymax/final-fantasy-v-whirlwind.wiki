@@ -5,6 +5,7 @@ List WIP.
 ## Game Modes
 
 ### Auto and manual seeding
+The first five letters of Bartz's name will be your seed.  Name Bartz "auto" for an auto seed that's different every run.
 ### Normal and Experimental modes
 Experimental has access to world warps and 4x ABP.
 ### LevelUp and Fiesta types
