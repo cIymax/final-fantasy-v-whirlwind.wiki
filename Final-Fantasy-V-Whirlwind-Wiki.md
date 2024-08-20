@@ -30,7 +30,8 @@ Includes chest items and chest gil.
 
 ## Game Improvements
 
-1. World warps: Tule, Tent Island, Xezat's Fleet, and Town of Mirage's Uncanny Door.
+1. World warps: Tule, Tent Island, Xezat's Fleet, and Town of Mirage's Uncanny Door.  Experimental mode only.
+1. All jobs available at start.  Experimental mode or Vanilla-Style-EarlyJobs only.
 1. Break Damage limit
 1. Break HP limit
 1. Break MP limit
