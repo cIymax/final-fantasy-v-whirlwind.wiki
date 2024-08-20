@@ -1,5 +1,7 @@
 ![](https://www.romhacking.net/translations/snes/images/7324titlescreen.png)
 
+List WIP.
+
 ## Game Modes
 
 1. Auto and manual seeding
