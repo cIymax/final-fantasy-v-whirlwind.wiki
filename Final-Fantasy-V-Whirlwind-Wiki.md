@@ -28,7 +28,7 @@ Early: all jobs are unlocked at game start.
 #### Chests
 Includes chest items and chest gil.
 #### Enemies
-Changes fixed encounters.  Does not affect fixed encounters.
+Changes random encounters.  Does not affect fixed encounters.
 #### Shop listings
 1. Shop equips.  Includes shop weapons, shop armor, or both
 1. Shop magic
