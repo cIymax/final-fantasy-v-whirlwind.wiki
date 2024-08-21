@@ -39,7 +39,7 @@ Changes random encounters.  Does not affect fixed encounters.
 1. New equip: Cursed Shield
 1. Win a hundred battles with Excalipur equipped for a secret.
 1. New boss challenge involving three bosses in a new formation
-1. Portal for unlocking hidden features - requires game clear.
+1. Portal for unlocking hidden features - requires game clear in a non-Vanilla run.
 
 ## Game Improvements
 
