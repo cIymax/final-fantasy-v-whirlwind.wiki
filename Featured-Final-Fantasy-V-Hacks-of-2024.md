@@ -1,4 +1,4 @@
-Whirlwind and all affiliated hacks.
+Whirlwind and all affiliated hacks are featured here.
 
 # Releases
 
