@@ -1,9 +1,9 @@
-# Whirlwind by clymax
+## Whirlwind by clymax
 
-# Clean Edition by xJ4cks
+## Clean Edition by xJ4cks
 
-# Pixel Freemaster by Nintenjda
+## Pixel Freemaster by Nintenjda
 
-# DressCode by Cubear
+## DressCode by Cubear
 
-# ReJobbed by YeOldeLoreMonger, Casual Tom, and xJ4cks
+## ReJobbed by YeOldeLoreMonger, Casual Tom, and xJ4cks
