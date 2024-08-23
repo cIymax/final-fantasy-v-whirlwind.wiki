@@ -2,7 +2,7 @@
 
 ## Clean Edition by xJ4cks
 
-## Pixel Freemaster by Nintenjda
+## Pixel Freemaster by Nintenja
 
 ## ReJobbed by YeOldeLoreMonger, Casual Tom, and xJ4cks
 
