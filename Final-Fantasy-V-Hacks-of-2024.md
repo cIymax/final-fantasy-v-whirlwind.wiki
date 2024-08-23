@@ -4,6 +4,6 @@
 
 ## Pixel Freemaster by Nintenjda
 
-## DressCode by Cubear
-
 ## ReJobbed by YeOldeLoreMonger, Casual Tom, and xJ4cks
+
+## DressCode by Cubear
