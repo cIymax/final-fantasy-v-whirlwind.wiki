@@ -24,7 +24,7 @@ https://www.romhacking.net/forum/index.php?topic=39167.0
 
 https://xj4cks.notion.site/FFV-ReJobbed-d03c54db3ea84e9ea9cf0a79d0497fde
 
-# In Planning
+# Planning
 
 ## Project Omega (formerly Giga)
 
