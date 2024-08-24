@@ -34,6 +34,6 @@ https://github.com/everything8215/ff5
 
 # Planning
 
-## Project Omega (formerly Giga)
+## Project Omega (formerly Giga) led by Nintenja
 
 https://xj4cks.notion.site/FF5-Omega-Roadmap-906f0259b7d446c5bf7b784840442419
