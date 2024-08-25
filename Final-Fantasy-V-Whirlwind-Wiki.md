@@ -44,8 +44,9 @@ Changes random encounters.  Does not affect fixed encounters.
 ## Game Improvements
 
 1. World warps: Tule, Tent Island, Xezat's Fleet, and Town of Mirage's Uncanny Door, with wrong-warp protection.  Experimental mode only.
-1. All jobs available at start.
-1. Encounters Off via Config.  Operational only after finishing a non-Vanilla run.
+1. All jobs available at start
+1. 4x ABP in Experimental mode, matching Pixel Remaster
+1. Encounters Off via Config.  Operational only after finishing a non-Vanilla run
 1. Game-clear data autosaved
 1. Hack seed-state saved when saving game
 1. Victory count now tracked and shown in Menu next to Gil
@@ -61,7 +62,7 @@ Changes random encounters.  Does not affect fixed encounters.
 1. L/R character scrolling for Equip and Status menus
 1. Rift Castle door persists
 1. Cutscene skips: intro, character recruitment, and tree ExDeath. Optional patch available to restore skipped cutscenes.
-1. Double walkspeed and runspeed
+1. Double walkspeed and runspeed, matching GBA version
 1. Mime sprites for Galuf
 
 ## Game Rebalancing
