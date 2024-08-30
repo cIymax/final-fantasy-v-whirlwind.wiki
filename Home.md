@@ -10,7 +10,8 @@ Fiesta with a Twist - FFV: Whirlwind has three actively maintained branches and 
 
 ### Release
 Release v0.50 - [RHDN](https://www.romhacking.net/translations/7324/)
-Other authorized hosts: RHDO, FantasyAnime
+
+Other authorized hosts: [RHDO](https://romhackplaza.org/romhacks/final-fantasy-v-whirlwind-snes/), [FantasyAnime](https://fantasyanime.com/finalfantasy/ff5/ff5down.htm)
 
 1. Random job per level up.
 1. Customize two more ability slots.
@@ -21,6 +22,7 @@ Other authorized hosts: RHDO, FantasyAnime
 
 ### Beta
 Beta v0.57 - RHDN bonus
+
 Other authorized hosts: RHDO, FantasyAnime
 
 1. Set seeds and random seeds now supported for a single fixed roll sequence per run (enabling races).
@@ -31,6 +33,9 @@ Other authorized hosts: RHDO, FantasyAnime
 
 ### Experimental
 Experimental v0.74e / Merged v1.40 - [FFVW Discord](https://discord.gg/8S2PXDAGvB))
+
+Other authorized hosts: none
+
 1. Experimental adds inter-world warps, 4x ABP, mechanics upgrades, and QoL improvements.
 1. Merged includes Config setting to switch between Beta (default) and Experimental versions on the fly.
 1. New: chest rando and enemy rando now supported!
