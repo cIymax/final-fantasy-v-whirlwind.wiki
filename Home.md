@@ -17,15 +17,16 @@ Other authorized hosts: [RHDO](https://romhackplaza.org/romhacks/final-fantasy-v
 1. Customize two more ability slots.
 1. All jobs can be rolled from the start.  Roll sequences are not fixed.
 1. Supports Retro Achievements ([Core Set](https://retroachievements.org/game/29847)).
-1. Specially made Clean patch [available](https://xj4cks.notion.site/FFV-Whirlwind-Clean-patch-b25beabca17b4b198c0ea20fc5a60b1b) for Release v0.50 thanks to [xJ4cks](https://www.romhacking.net/community/8447/) (last Clean update 8/7/24; older Clean versions [here](https://www.romhacking.net/hacks/8332/))
 1. Latest news: under consideration for inclusion in Project [Omega](https://www.romhacking.net/forum/index.php?topic=39424.0) (formerly Giga) alongside [Pixel Freemaster](https://www.romhacking.net/hacks/8743/) and [Clean](https://www.romhacking.net/hacks/8332/).
 
 #### Clean by xJacks
-Optional Upgrade: xJ4cks's Clean Edition for FFVW Release
+Optional Upgrade: [xJ4cks](https://www.romhacking.net/community/8447/'s Clean Edition for FFVW Release v0.50
 
 https://xj4cks.notion.site/FFV-Whirlwind-Clean-patch-b25beabca17b4b198c0ea20fc5a60b1b
 
-Also check out Clean for FFV/FF5r here.
+(last Clean update 8/7/24; older Clean versions [here](https://www.romhacking.net/hacks/8332/))
+
+Also check out Clean for FFV/FF5r [here](https://www.romhacking.net/hacks/8332/).
 
 ### Beta
 Beta v0.57 - RHDN bonus
