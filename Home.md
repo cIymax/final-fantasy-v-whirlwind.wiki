@@ -1,7 +1,7 @@
 ![](https://www.romhacking.net/translations/snes/images/7324titlescreen.png)
 
 ## Patch Info
-Use over RPGe translation.
+Use over RPGe [translation](https://www.romhacking.net/translations/353/).
 
 ## Available Builds
 
