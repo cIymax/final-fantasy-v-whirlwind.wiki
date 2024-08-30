@@ -1,5 +1,8 @@
 ![](https://www.romhacking.net/translations/snes/images/7324titlescreen.png)
 
+## Patch Info
+Use over RPGe translation.
+
 ## Available Builds
 
 A. Fiesta with a Twist
