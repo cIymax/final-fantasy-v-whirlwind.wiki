@@ -86,6 +86,7 @@ Changes random encounters.  Does not affect fixed encounters.
 
 ### Release - RHDN
 https://www.romhacking.net/translations/7324/
+
 Other authorized hosts: RHDO, FantasyAnime
 ### Beta - RHDN bonus
 Other authorized hosts: RHDO, FantasyAnime
