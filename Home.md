@@ -45,7 +45,7 @@ Other authorized hosts: none
 
 1. Experimental adds inter-world warps, 4x ABP, mechanics upgrades, and QoL improvements.
 1. Merged includes Config setting to switch between Beta (default) and Experimental versions on the fly.
-1. Additional game modes that can be mixed and matched with Beta/Experimental.
+1. Additional game [modes](https://github.com/cIymax/final-fantasy-v-whirlwind/wiki/2.-Game-Modes) that can be mixed and matched with Beta/Experimental.
 1. New: chest rando and enemy rando now supported.
 1. Supports Retro Achievements ([Bonus Set](https://retroachievements.org/game/29863)).
 
