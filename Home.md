@@ -25,7 +25,7 @@ Optional Upgrade: [xJ4cks](https://www.romhacking.net/community/8447/)'s Clean E
 Also check out Clean for FFV/FF5r [here](https://www.romhacking.net/hacks/8332/).
 
 ### Beta
-Beta v0.57 - RHDN bonus
+Beta v0.57 - RHDN bonus (same link as above)
 
 Other authorized hosts: RHDO, FantasyAnime
 
