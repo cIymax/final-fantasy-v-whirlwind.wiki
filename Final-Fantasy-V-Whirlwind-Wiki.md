@@ -89,6 +89,7 @@ Other authorized hosts: RHDO, FantasyAnime
 ### Beta - RHDN bonus
 Other authorized hosts: RHDO, FantasyAnime
 ### Experimental - FFVW Discord
+https://discord.gg/8S2PXDAGvB
 
 ## Optional Upgrade Patches
 
