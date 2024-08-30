@@ -1,6 +1,9 @@
 # Final Fantasy V Whirlwind
 ![](https://www.romhacking.net/translations/snes/images/7324titlescreen.png)
 
+## Official Community Discord
+https://discord.gg/8S2PXDAGvB
+
 ## Patch Info
 Use over RPGe [translation](https://www.romhacking.net/translations/353/).
 
