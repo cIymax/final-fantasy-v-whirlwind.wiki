@@ -1,5 +1,6 @@
 # Final Fantasy V Whirlwind
 ![](https://www.romhacking.net/translations/snes/images/7324titlescreen.png)
+![](https://i.imgur.com/xAkYjG2.png)
 
 ## Community Discord
 Non-expiring [invite](https://discord.gg/8S2PXDAGvB)
