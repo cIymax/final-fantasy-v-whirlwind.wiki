@@ -25,6 +25,8 @@ Optional Upgrade: xJ4cks's Clean Edition for FFVW Release
 
 https://xj4cks.notion.site/FFV-Whirlwind-Clean-patch-b25beabca17b4b198c0ea20fc5a60b1b
 
+Also check out Clean for FFV/FF5r here.
+
 ### Beta
 Beta v0.57 - RHDN bonus
 
