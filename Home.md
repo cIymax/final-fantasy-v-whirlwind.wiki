@@ -1,4 +1,4 @@
-# Final Fantasy V Whirlwind
+# Final Fantasy V: Whirlwind (FFVW)
 ![](https://www.romhacking.net/translations/snes/images/7324titlescreen.png)
 ![](https://i.imgur.com/xAkYjG2.png)
 
