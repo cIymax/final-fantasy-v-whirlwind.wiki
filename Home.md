@@ -4,7 +4,7 @@
 
 A. Fiesta with a Twist
 
-The Final Fantasy V: Whirlwind (FFVW) hack for SFC has three actively maintained branches and is built atop the [Challenge Pack](https://www.romhacking.net/translations/7358/).  They are explained below.
+The Final Fantasy V: Whirlwind (FFVW) hack for SFC has three actively maintained branches and is built atop the [Challenge Pack](https://github.com/cIymax/final-fantasy-v-challenge-pack/wiki).  They are explained below.
 
 ### Release v0.50 - RHDN
 1. Random job per level up.
@@ -43,3 +43,4 @@ https://xj4cks.notion.site/FFV-Whirlwind-Clean-patch-b25beabca17b4b198c0ea20fc5a
 ## Base Hack
 
 ### FFV Challenge Pack
+https://github.com/cIymax/final-fantasy-v-challenge-pack/wiki
