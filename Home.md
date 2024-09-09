@@ -23,7 +23,7 @@ Other authorized hosts: [RHDO](https://romhackplaza.org/romhacks/final-fantasy-v
 1. Supports Retro Achievements ([Core Set](https://retroachievements.org/game/29847)).
 1. Latest news: under consideration for inclusion in Project [Omega](https://www.romhacking.net/forum/index.php?topic=39424.0) (formerly Giga) alongside [Pixel Freemaster](https://www.romhacking.net/hacks/8743/) and [Clean](https://www.romhacking.net/hacks/8332/).
 
-#### Clean-Edition Upgrade
+#### Clean Edition by xJ4cks
 Optional Upgrade: [xJ4cks](https://www.romhacking.net/community/8447/)'s Clean Edition for FFVW Release v0.50 [here](https://xj4cks.notion.site/FFV-Whirlwind-Clean-patch-b25beabca17b4b198c0ea20fc5a60b1b).
 
 Also check out Clean for FFV/FF5r [here](https://www.romhacking.net/hacks/8332/).
