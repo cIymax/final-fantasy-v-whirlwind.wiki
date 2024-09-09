@@ -12,7 +12,7 @@ Use over RPGe [translation](https://www.romhacking.net/translations/353/).
 
 Fiesta with a Twist - FFV: Whirlwind has three actively maintained branches and is built atop the [Challenge Pack](https://github.com/cIymax/final-fantasy-v-challenge-pack/wiki).  They are explained below.
 
-### Release
+### v0.50 Release
 Release v0.50 - [RHDN](https://www.romhacking.net/translations/7324/)
 
 Other authorized hosts: [RHDO](https://romhackplaza.org/romhacks/final-fantasy-v-whirlwind-snes/), [FantasyAnime](https://fantasyanime.com/finalfantasy/ff5/ff5down.htm)
@@ -28,7 +28,7 @@ Optional Upgrade: [xJ4cks](https://www.romhacking.net/community/8447/)'s Clean E
 
 Also check out Clean for FFV/FF5r [here](https://www.romhacking.net/hacks/8332/).
 
-### Beta
+### v0.57 Beta
 Beta v0.57 - RHDN bonus (same link as above)
 
 Other authorized hosts: RHDO, FantasyAnime
@@ -39,7 +39,7 @@ Other authorized hosts: RHDO, FantasyAnime
 1. Naming Bartz "auto" (without the quotes) gives you a random seed.
 1. Supports Retro Achievements (Core Set).
 
-### Experimental
+### v1.42 Experimental
 Experimental v0.74e / Merged v1.42 - recommended; private build available via [FFVW Discord](https://discord.gg/8S2PXDAGvB)
 
 Other authorized hosts: none
