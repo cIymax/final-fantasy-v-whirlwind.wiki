@@ -39,7 +39,7 @@ Other authorized hosts: RHDO, FantasyAnime
 1. Naming Bartz "auto" (without the quotes) gives you a random seed.
 1. Supports Retro Achievements (Core Set).
 
-### Experimental
+### Experimental - Recommended
 Experimental v0.74e / Merged v1.42 - [FFVW Discord](https://discord.gg/8S2PXDAGvB)
 
 Other authorized hosts: none
