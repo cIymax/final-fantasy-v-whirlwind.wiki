@@ -6,7 +6,9 @@
 Non-expiring [invite](https://discord.gg/8S2PXDAGvB)
 
 ## Patch Info
-Use over RPGe [translation](https://www.romhacking.net/translations/353/).
+1. Use over RPGe [translation](https://www.romhacking.net/translations/353/)
+1. Recommended emulator: [Mesen2](https://github.com/SourMesen/Mesen2)
+1. Recommended patcher: [flips](https://www.romhacking.net/utilities/1040/)
 
 ## Available Builds
 
