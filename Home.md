@@ -53,6 +53,14 @@ Other authorized hosts: none
 1. New: chest rando, enemy rando, and shop rando now supported.
 1. Supports Retro Achievements ([Bonus Set](https://retroachievements.org/game/29863)).
 
+## Retro Achievements
+
+### Core Set
+https://retroachievements.org/game/29847
+
+### Bonus Set
+https://retroachievements.org/game/29863
+
 ## Base Hack
 
 ### FFV Challenge Pack
