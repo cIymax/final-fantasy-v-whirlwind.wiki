@@ -47,8 +47,8 @@ Experimental v0.74e / Merged v1.42 - recommended; private build available via [F
 
 Other authorized hosts: none
 
-1. Experimental adds inter-world warps, 4x ABP, mechanics [upgrades](https://github.com/cIymax/final-fantasy-v-whirlwind/wiki/1.-Game-Changes), and QoL improvements.  Also adds secrets and bugfixes.
-1. Merged includes Config setting to switch between Beta (default) and Experimental versions on the fly.  However, both versions will enjoy the same mechanics upgrades, QoL improvements, secrets, and bugfixes.
+1. Experimental adds inter-world warps, 4x ABP, mechanics [upgrades](https://github.com/cIymax/final-fantasy-v-whirlwind/wiki/1.-Game-Changes), and QoL improvements.  Also adds secrets and bugfixes.  For the full list of changes, see [here](https://github.com/cIymax/final-fantasy-v-whirlwind/wiki/1.-Game-Changes).
+1. Merged includes Config setting to switch between Beta (default) and Experimental versions on the fly.  However, both versions in Merged will enjoy the same mechanics upgrades, QoL improvements, secrets, and bugfixes.
 1. Additional game [modes](https://github.com/cIymax/final-fantasy-v-whirlwind/wiki/2.-Game-Modes) that can be mixed and matched with Beta/Experimental.
 1. New: chest rando, enemy rando, and shop rando now supported.
 1. Supports Retro Achievements ([Bonus Set](https://retroachievements.org/game/29863)).
