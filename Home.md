@@ -23,7 +23,7 @@ Other authorized hosts: [RHDO](https://romhackplaza.org/romhacks/final-fantasy-v
 1. Random job per level up.
 1. Customize two more ability slots.
 1. All jobs can be rolled from the start.  Roll sequences are not fixed.
-1. Supports Retro Achievements ([Core Set](https://retroachievements.org/game/29847)).
+1. Supports Retro Achievements ([Core Set](https://github.com/cIymax/final-fantasy-v-whirlwind/wiki#core-set)).
 1. Latest news: under consideration for inclusion in Project [Omega](https://www.romhacking.net/forum/index.php?topic=39424.0) (formerly Giga) alongside [Pixel Freemaster](https://www.romhacking.net/hacks/8743/) and [Clean](https://www.romhacking.net/hacks/8332/).
 
 #### Clean Edition by xJ4cks
@@ -51,7 +51,7 @@ Other authorized hosts: none
 1. Merged includes Config setting to switch between Beta (default) and Experimental versions on the fly.  However, both versions in Merged will enjoy the same mechanics upgrades, QoL improvements, secrets, and bugfixes.
 1. Additional game [modes](https://github.com/cIymax/final-fantasy-v-whirlwind/wiki/2.-Game-Modes) that can be mixed and matched with Beta/Experimental.
 1. New: chest rando, enemy rando, and shop rando now supported and are even configurable mid-run.
-1. Supports Retro Achievements ([Bonus Set](https://retroachievements.org/game/29863)).
+1. Supports Retro Achievements ([Bonus Set](https://github.com/cIymax/final-fantasy-v-whirlwind/wiki#bonus-set)).
 
 ## D. Retro Achievements
 
