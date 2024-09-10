@@ -6,7 +6,7 @@
 Non-expiring [invite](https://discord.gg/8S2PXDAGvB)
 
 ## Patch Info
-1. Use over RPGe [translation](https://www.romhacking.net/translations/353/)
+1. Use over RPGe [translation](https://www.romhacking.net/translations/353/) of FFV(J)
 1. Recommended patcher: [Flips](https://www.romhacking.net/utilities/1040/)
 1. Recommended emulator: [Mesen2](https://github.com/SourMesen/Mesen2)
 
