@@ -65,3 +65,6 @@ https://retroachievements.org/game/29863
 
 ### FFV Challenge Pack
 https://github.com/cIymax/final-fantasy-v-challenge-pack/wiki
+
+### Mime Galuf Battle Sprites in FFV
+https://www.romhacking.net/hacks/8668/
