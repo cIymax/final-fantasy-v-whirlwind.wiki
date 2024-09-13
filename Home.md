@@ -5,13 +5,17 @@
 ## A. Community Discord
 Non-expiring [invite](https://discord.gg/8S2PXDAGvB)
 
-## B. Patch Info
+## B. Trailer
+
+https://www.youtube.com/watch?v=_9su_RzIIZM
+
+## C. Patch Info
 1. Use over RPGe [translation](https://www.romhacking.net/translations/353/) of FFV(J) with CRC32 of C1BC267D
 1. Recommended patcher: [Flips](https://www.romhacking.net/utilities/1040/) (Windows/Linux), [UniPatcher](https://play.google.com/store/apps/details?id=org.emunix.unipatcher) (Android), [MultiPatch](https://www.romhacking.net/utilities/746) (MacOS)
 1. Recommended emulator: [Mesen2](https://github.com/SourMesen/Mesen2) (Windows/Linux/MacOS), [Snes9x EX+](https://play.google.com/store/apps/details?id=com.explusalpha.Snes9xPlus) (Android)
 1. If going for achievements, use RetroArch with Mesen-S core or get suggestions from our Discord members.  Core Set and Bonus Set require different patches.
 
-## C. Available Builds
+## D. Available Builds
 
 Fiesta with a Twist - FFV: Whirlwind has three actively maintained branches and is built atop the [Challenge Pack](https://github.com/cIymax/final-fantasy-v-challenge-pack/wiki).  They are explained below.
 
@@ -53,7 +57,7 @@ Other authorized hosts: none
 1. New: chest rando, enemy rando, and shop rando now supported and are even configurable mid-run.
 1. Supports Retro Achievements ([Bonus Set](https://github.com/cIymax/final-fantasy-v-whirlwind/wiki#bonus-set)).
 
-## D. Retro Achievements
+## E. Retro Achievements
 
 ### Core Set
 https://retroachievements.org/game/29847
@@ -61,7 +65,7 @@ https://retroachievements.org/game/29847
 ### Bonus Set
 https://retroachievements.org/game/29863
 
-## E. Base Hack
+## F. Base Hack
 
 ### FFV Challenge Pack
 https://github.com/cIymax/final-fantasy-v-challenge-pack/wiki
