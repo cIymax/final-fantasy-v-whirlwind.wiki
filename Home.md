@@ -5,7 +5,7 @@
 ## A. Community Discord
 Non-expiring [invite](https://discord.gg/8S2PXDAGvB)
 
-## B. Trailer
+## B. Hack Trailer
 
 https://www.youtube.com/watch?v=_9su_RzIIZM
 
