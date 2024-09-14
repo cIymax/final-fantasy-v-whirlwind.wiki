@@ -65,6 +65,9 @@ https://retroachievements.org/game/29847
 ### Bonus Set
 https://retroachievements.org/game/29863
 
+### Achievement Trailer
+https://www.youtube.com/watch?v=frYjHckImSQ
+
 ## F. Base Hack
 
 ### FFV Challenge Pack
