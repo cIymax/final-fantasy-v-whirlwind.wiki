@@ -73,5 +73,7 @@ https://www.youtube.com/watch?v=frYjHckImSQ
 ### FFV Challenge Pack
 https://github.com/cIymax/final-fantasy-v-challenge-pack/wiki
 
+## G. Related Hacks
+
 ### Mime Galuf Battle Sprites in FFV
 https://www.romhacking.net/hacks/8668/
