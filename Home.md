@@ -57,6 +57,10 @@ Other authorized hosts: none
 1. New: chest rando, enemy rando, and shop rando now supported and are even configurable mid-run.
 1. Supports Retro Achievements ([Bonus Set](https://github.com/cIymax/final-fantasy-v-whirlwind/wiki#bonus-set)).
 
+### Versioning Scheme
+
++0.1 for the first two builds, then +0.01 for subsequent builds
+
 ## E. Retro Achievements
 
 ### Core Set
