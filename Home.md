@@ -47,7 +47,7 @@ Other authorized hosts: RHDO, FantasyAnime
 1. Supports Retro Achievements (Core Set).
 
 ### Experimental
-Experimental v0.74e / Merged v1.55 - recommended; private build; available via [FFVW Discord](https://discord.gg/8S2PXDAGvB)
+Experimental v0.74e / Merged v1.56 - recommended; private build; available via [FFVW Discord](https://discord.gg/8S2PXDAGvB)
 
 Other authorized hosts: none
 
