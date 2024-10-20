@@ -3,6 +3,8 @@
 ![](https://i.imgur.com/xAkYjG2.png)
 
 ## A. Community Discord
+Final Fantasy V Central - brought to you by the Whirlwind Community
+
 Non-expiring [invite](https://discord.gg/8S2PXDAGvB)
 
 ## B. Hack Trailer
