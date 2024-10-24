@@ -3,7 +3,7 @@
 ![](https://i.imgur.com/xAkYjG2.png)
 
 ## A. In the Media
-_"Fiesta... with a twist" — Davidvinc RPGs @ YouTube, July 2024_
+_"Fiesta... with a twist" — Davidvinc RPGs @ YouTube, July 2024_ [[link](https://www.youtube.com/clip/UgkxTrGGUkrt_ctzSinfD9LHbKCdt1KIVWlN)]
 
 ## B. Community Discord
 Final Fantasy V Central - brought to you by the Whirlwind Community [non expiring [invite](https://discord.gg/8S2PXDAGvB)]
