@@ -50,7 +50,7 @@ Other authorized hosts: RHDO, FantasyAnime
 1. Supports Retro Achievements (Core Set).
 
 ### Experimental
-Experimental v0.74e / Merged v1.57 - recommended; private build; available via FFV Central [Discord](https://github.com/cIymax/final-fantasy-v-whirlwind/wiki#a-community-discord)
+Experimental v0.74e / Merged v1.57 - recommended; private build; available via FFV Central [Discord](https://github.com/cIymax/final-fantasy-v-whirlwind/wiki#b-community-discord)
 
 Other authorized hosts: none
 
