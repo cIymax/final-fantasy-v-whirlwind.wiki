@@ -84,3 +84,6 @@ https://github.com/cIymax/final-fantasy-v-challenge-pack/wiki
 
 ### Mime Galuf Battle Sprites in FFV
 https://www.romhacking.net/hacks/8668/
+
+### Assorted Bugfixes for FF5 Double EXP, Gold and ABP
+https://www.romhacking.net/hacks/8749/
