@@ -20,7 +20,7 @@ https://www.youtube.com/watch?v=_9su_RzIIZM
 
 ## E. Available Builds
 
-Fiesta with a Twist - FFV: Whirlwind has three actively maintained branches and is built atop the [Challenge Pack](https://github.com/cIymax/final-fantasy-v-challenge-pack/wiki).  They are explained below.
+FFV: Whirlwind has three actively maintained branches and is built atop the [Challenge Pack](https://github.com/cIymax/final-fantasy-v-challenge-pack/wiki).  They are explained below.
 
 ### Release
 Release v0.50 - [RHDN](https://www.romhacking.net/translations/7324/)
