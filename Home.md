@@ -12,13 +12,17 @@ Final Fantasy V Central - brought to you by the Whirlwind Community [non expirin
 
 https://www.youtube.com/watch?v=_9su_RzIIZM
 
-## D. Patch Info
+## D. News Publication
+
+https://www.romhacking.net/news/3057/
+
+## E. Patch Info
 1. Use over RPGe [translation](https://www.romhacking.net/translations/353/) of FFV(J) with CRC32 of C1BC267D
 1. Recommended patcher: [Flips](https://www.romhacking.net/utilities/1040/) (Windows/Linux), [UniPatcher](https://play.google.com/store/apps/details?id=org.emunix.unipatcher) (Android), [MultiPatch](https://www.romhacking.net/utilities/746) (MacOS)
 1. Recommended emulator: [Mesen2](https://github.com/SourMesen/Mesen2) (Windows/Linux/MacOS), [Snes9x EX+](https://play.google.com/store/apps/details?id=com.explusalpha.Snes9xPlus) (Android)
 1. If going for achievements, use RetroArch with Mesen-S core or get suggestions from our Discord members.  Core Set and Bonus Set require different patches.
 
-## E. Available Builds
+## F. Available Builds
 
 FFV: Whirlwind has three actively maintained branches and is built atop the [Challenge Pack](https://github.com/cIymax/final-fantasy-v-challenge-pack/wiki).  They are explained below.
 
@@ -64,7 +68,7 @@ Other authorized hosts: none
 
 +0.1 for the first two builds, then +0.01 for subsequent builds
 
-## F. Retro Achievements
+## G. Retro Achievements
 
 ### Core Set
 https://retroachievements.org/game/29847
@@ -75,12 +79,12 @@ https://retroachievements.org/game/29863
 ### Achievement Trailer
 https://www.youtube.com/watch?v=frYjHckImSQ
 
-## G. Base Hack
+## H. Base Hack
 
 ### FFV Challenge Pack
 https://github.com/cIymax/final-fantasy-v-challenge-pack/wiki
 
-## H. Related Hacks
+## I. Related Hacks
 
 ### Mime Galuf Battle Sprites in FFV
 https://www.romhacking.net/hacks/8668/
