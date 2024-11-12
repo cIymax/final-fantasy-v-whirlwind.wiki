@@ -1,6 +1,7 @@
 # Final Fantasy V: Whirlwind
 ![](https://www.romhacking.net/translations/snes/images/7324titlescreen.png)
 ![](https://i.imgur.com/xAkYjG2.png)
+Open-World Self-Randomizing Romhack
 
 ## A. In the Media
 _"Fiesta... with a twist" — Davidvinc RPGs @ YouTube, July 2024_ [[clip](https://www.youtube.com/clip/UgkxTrGGUkrt_ctzSinfD9LHbKCdt1KIVWlN)]
