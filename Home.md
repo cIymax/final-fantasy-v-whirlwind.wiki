@@ -1,5 +1,6 @@
 # Final Fantasy V: Whirlwind
-Open-World Self-Randomizing Romhack Doubling as Definitive Edition with Vanilla Mode
+Open-World Self-Randomizing Romhack
+Dev Build Doubles as Definitive Edition with Vanilla and Fiesta Modes
 
 ![](https://www.romhacking.net/translations/snes/images/7324titlescreen.png)
 ![](https://i.imgur.com/xAkYjG2.png)
