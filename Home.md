@@ -31,7 +31,7 @@ FFV: Whirlwind has three actively maintained branches and is built atop the [Cha
 ### Release
 Release v0.50 - [RHDN](https://www.romhacking.net/translations/7324/)
 
-Other authorized hosts: [RHDO](https://romhackplaza.org/romhacks/final-fantasy-v-whirlwind-snes/), [FantasyAnime](https://fantasyanime.com/finalfantasy/ff5/ff5down.htm)
+Other authorized hosts: RHDI, [RHDO](https://romhackplaza.org/romhacks/final-fantasy-v-whirlwind-snes/), [FantasyAnime](https://fantasyanime.com/finalfantasy/ff5/ff5down.htm)
 
 1. Random job per level up.
 1. Customize two more ability slots.
@@ -47,7 +47,7 @@ Also check out Clean for FFV/FF5r [here](https://www.romhacking.net/hacks/8332/)
 ### Beta
 Beta v0.57 - RHDN bonus (same link as above)
 
-Other authorized hosts: RHDO, FantasyAnime
+Other authorized hosts: RHDI, RHDO, FantasyAnime
 
 1. Set seeds and random seeds now supported for a single fixed roll sequence per run (enabling races).
 1. Save files extended to support saving seed state.
