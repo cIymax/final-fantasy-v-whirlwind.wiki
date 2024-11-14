@@ -31,7 +31,7 @@ FFV: Whirlwind has three actively maintained branches and is built atop the [Cha
 ### Release
 Release v0.50 - [RHDN](https://www.romhacking.net/translations/7324/)
 
-Other authorized hosts: RHDI, [RHDO](https://romhackplaza.org/romhacks/final-fantasy-v-whirlwind-snes/), [FantasyAnime](https://fantasyanime.com/finalfantasy/ff5/ff5down.htm)
+Other authorized hosts: [RHDI](https://romhack.ing/database/content/entry/zo1mBZMBIJ1dLCzKV5S3), [RHDO](https://romhackplaza.org/romhacks/final-fantasy-v-whirlwind-snes/), [FantasyAnime](https://fantasyanime.com/finalfantasy/ff5/ff5down.htm)
 
 1. Random job per level up.
 1. Customize two more ability slots.
