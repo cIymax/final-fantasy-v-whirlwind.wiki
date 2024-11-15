@@ -10,7 +10,7 @@ Dev Build Doubles as Definitive Edition with Vanilla and Fiesta Modes
 _"Fiesta... with a twist" — Davidvinc RPGs @ YouTube, July 2024_ [[clip](https://www.youtube.com/clip/UgkxTrGGUkrt_ctzSinfD9LHbKCdt1KIVWlN)]
 
 ## B. Community Discord
-Final Fantasy V Central - brought to you by the Whirlwind Community [non-expiring [invite](https://discord.gg/8S2PXDAGvB)]
+Final Fantasy V Central [non-expiring [invite](https://discord.gg/8S2PXDAGvB)]
 
 ## C. Hack Trailer
 
