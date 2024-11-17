@@ -97,4 +97,4 @@ https://www.romhacking.net/hacks/8668/
 https://www.romhacking.net/hacks/8749/
 
 ## J. Tags
-randomizer
+job randomizer
