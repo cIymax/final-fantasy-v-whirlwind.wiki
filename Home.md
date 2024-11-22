@@ -72,7 +72,11 @@ Other authorized hosts: none
 
 +0.1 for the first two builds, then +0.01 for subsequent builds
 
-## G. Retro Achievements
+## G. Speedrun.com Leaderboard
+
+https://www.speedrun.com/Final_Fantasy_V_Whirlwind
+
+## H. Retro Achievements
 
 ### Core Set
 https://retroachievements.org/game/29847
@@ -83,12 +87,12 @@ https://retroachievements.org/game/29863
 ### Achievement Trailer
 https://www.youtube.com/watch?v=frYjHckImSQ
 
-## H. Base Hack
+## I. Base Hack
 
 ### FFV Challenge Pack
 https://github.com/cIymax/final-fantasy-v-challenge-pack/wiki
 
-## I. Related Hacks
+## J. Related Hacks
 
 ### Mime Galuf Battle Sprites in FFV
 https://www.romhacking.net/hacks/8668/
@@ -96,5 +100,5 @@ https://www.romhacking.net/hacks/8668/
 ### Assorted Bugfixes for FF5 Double EXP, Gold and ABP
 https://www.romhacking.net/hacks/8749/
 
-## J. Tags
+## K. Tags
 job randomizer
