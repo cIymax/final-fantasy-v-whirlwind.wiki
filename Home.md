@@ -5,6 +5,7 @@ Dev Build Doubles as V Definitive Edition with Vanilla and Fiesta Modes
 
 ![](https://www.romhacking.net/translations/snes/images/7324titlescreen.png)
 ![](https://i.imgur.com/xAkYjG2.png)
+![image](https://github.com/user-attachments/assets/b1cb96ac-e921-4680-bc9d-abfb8990233c)
 
 ## A. In the Media
 _"Fiesta... with a twist" — Davidvinc RPGs @ YouTube, July 2024_ [[clip](https://www.youtube.com/clip/UgkxTrGGUkrt_ctzSinfD9LHbKCdt1KIVWlN)]
