@@ -31,11 +31,11 @@ https://www.romhacking.net/news/3057/
 1. Recommended emulator: [Mesen2](https://github.com/SourMesen/Mesen2) (Windows/Linux/MacOS), [Snes9x EX+](https://play.google.com/store/apps/details?id=com.explusalpha.Snes9xPlus) (Android)
 1. If going for achievements, use RetroArch with Mesen-S core or get suggestions from our Discord members.  Core Set and Bonus Set require different patches.
 
-## H. Speedrun.com Leaderboard
+## G. Speedrun.com Leaderboard
 
 https://www.speedrun.com/Final_Fantasy_V_Whirlwind
 
-## I. Retro Achievements
+## H. Retro Achievements
 
 ### Core Set
 https://retroachievements.org/game/29847
@@ -46,12 +46,12 @@ https://retroachievements.org/game/29863
 ### Achievement Trailer
 https://www.youtube.com/watch?v=frYjHckImSQ
 
-## J. Base Hack
+## I. Base Hack
 
 ### FFV Challenge Pack
 https://github.com/cIymax/final-fantasy-v-challenge-pack/wiki
 
-## K. Related Hacks
+## J. Related Hacks
 
 ### Mime Galuf Battle Sprites in FFV
 https://www.romhacking.net/hacks/8668/
@@ -59,5 +59,5 @@ https://www.romhacking.net/hacks/8668/
 ### Assorted Bugfixes for FF5 Double EXP, Gold and ABP
 https://www.romhacking.net/hacks/8749/
 
-## L. Tags
+## K. Tags
 job randomizer
