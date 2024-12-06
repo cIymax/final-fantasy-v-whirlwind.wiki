@@ -53,5 +53,9 @@ https://www.romhacking.net/hacks/8668/
 ### Assorted Bugfixes for FF5 Double EXP, Gold and ABP
 https://www.romhacking.net/hacks/8749/
 
-## J. Tags
+## J. Affiliated Subreddit
+
+https://www.reddit.com/r/FinalFantasyMods/
+
+## K. Tags
 job randomizer
