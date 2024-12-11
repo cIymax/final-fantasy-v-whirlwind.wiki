@@ -1,3 +1,5 @@
+![image](https://github.com/user-attachments/assets/0a2845ea-f32c-43cc-8487-c45ea55064ba)
+
 # Final Fantasy V: Whirlwind
 
 V definitive edition with a whirlwind of game modes.  Playable as an open-world self-randomizing romhack.
