@@ -52,7 +52,7 @@ https://github.com/cIymax/final-fantasy-v-challenge-pack/wiki
 https://www.romhacking.net/hacks/8668/
 
 ### Assorted Bugfixes for FF5 Double EXP, Gold and ABP
-https://www.romhacking.net/hacks/8749/
+https://romhackplaza.org/romhacks/assorted-bugfixes-for-ff5-double-exp-gold-and-abp-snes/
 
 ## J. Tags
 job randomizer
