@@ -26,11 +26,15 @@ https://www.youtube.com/watch?v=MKRXy8gG61g
 
 https://www.romhacking.net/news/3057/
 
-## F. Speedrun.com Leaderboard
+## F. Site Publication
+
+https://ff5central.com/romhacks/ff5-whirlwind-released/
+
+## G. Speedrun.com Leaderboard
 
 https://www.speedrun.com/Final_Fantasy_V_Whirlwind
 
-## G. Retro Achievements
+## H. Retro Achievements
 
 ### Core Set
 https://retroachievements.org/game/29847
@@ -41,12 +45,12 @@ https://retroachievements.org/game/29863
 ### Achievement Trailer
 https://www.youtube.com/watch?v=frYjHckImSQ
 
-## H. Base Hack
+## I. Base Hack
 
 ### FFV Challenge Pack
 https://github.com/cIymax/final-fantasy-v-challenge-pack/wiki
 
-## I. Related Hacks
+## J. Related Hacks
 
 ### Mime Galuf Battle Sprites in FFV
 https://www.romhacking.net/hacks/8668/
@@ -54,5 +58,5 @@ https://www.romhacking.net/hacks/8668/
 ### Assorted Bugfixes for FF5 Double EXP, Gold and ABP
 https://romhackplaza.org/romhacks/assorted-bugfixes-for-ff5-double-exp-gold-and-abp-snes/
 
-## J. Tags
+## K. Tags
 job randomizer
